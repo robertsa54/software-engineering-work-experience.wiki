@@ -60,16 +60,3 @@ when creating lists, Kotlin can infer the types of items stored. to declare the 
 maps are ordered so to access an item in a map, use the indexed access operator []:
 to find out then number of items in this map, you can use the .count function
 to add or remove items from a mutable map, use .put() and .remove() functions respectively
-
-
-
-
-
-((request.internet || request.tv) && (request.mobile || request.landline)) {
-      println("I would route to both the Telecoms and Broadband department")
-
-(request.mobile || request.landline) {
-      println("I would route to Telecoms department")
-
-(request.internet || request.tv) {
-      println("I would route to Broadband department")
