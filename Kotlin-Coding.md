@@ -1,0 +1,12 @@
+https://pl.kotl.in/vbHpjZ0MD challenge 1
+https://pl.kotl.in/-kqkz6zgy challenge 2
+
+
+
+
+
+https://skyglobal-my.sharepoint.com/:w:/r/personal/robbie_avans_sky_uk/Documents/Work%20Experience%20Notes.docx?d=w371375e6d9e24d6c8d80ba4dbc71b30f&csf=1&web=1&e=hZpmMg
+
+https://skyglobal-my.sharepoint.com/:w:/r/personal/robbie_avans_sky_uk/Documents/Paper%20Form%20for%20Firmanent.docx?d=w218c2e485bc648b6a93d6c1e789bffa3&csf=1&web=1&e=V9M15h
+
+
